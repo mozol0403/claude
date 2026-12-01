@@ -1,29 +1,13 @@
 {
  "daily_sent": "2026-11-28",
  "days": {
-  "2026-12-01": {
-   "off": [
-    [
-     0,
-     300,
-     "definite"
-    ],
-    [
-     600,
-     960,
-     "definite"
-    ],
-    [
-     1260,
-     1440,
-     "definite"
-    ]
-   ],
-   "status": "ScheduleApplies"
-  },
   "2026-12-02": {
    "off": [],
-   "status": "WaitingForSchedule"
+   "status": "EmergencyShutdowns"
+  },
+  "2026-12-03": {
+   "off": [],
+   "status": "EmergencyShutdowns"
   }
  },
  "fail_count": 0,
