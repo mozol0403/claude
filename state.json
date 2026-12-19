@@ -1,5 +1,5 @@
 {
- "daily_sent": "2026-12-04",
+ "daily_sent": "2026-12-20",
  "days": {
   "2026-12-19": {
    "off": [
@@ -22,8 +22,19 @@
    "status": "ScheduleApplies"
   },
   "2026-12-20": {
-   "off": [],
-   "status": "WaitingForSchedule"
+   "off": [
+    [
+     420,
+     660,
+     "definite"
+    ],
+    [
+     960,
+     1290,
+     "definite"
+    ]
+   ],
+   "status": "ScheduleApplies"
   }
  },
  "fail_count": 0,
