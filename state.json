@@ -17,8 +17,19 @@
    "status": "ScheduleApplies"
   },
   "2026-12-21": {
-   "off": [],
-   "status": "WaitingForSchedule"
+   "off": [
+    [
+     300,
+     540,
+     "definite"
+    ],
+    [
+     750,
+     1170,
+     "definite"
+    ]
+   ],
+   "status": "ScheduleApplies"
   }
  },
  "fail_count": 0,
