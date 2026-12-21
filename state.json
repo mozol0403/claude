@@ -1,22 +1,27 @@
 {
  "daily_sent": "2026-12-21",
  "days": {
-  "2026-12-21": {
+  "2026-12-22": {
    "off": [
     [
-     300,
-     540,
+     90,
+     270,
      "definite"
     ],
     [
-     750,
-     1170,
+     600,
+     990,
+     "definite"
+    ],
+    [
+     1260,
+     1440,
      "definite"
     ]
    ],
    "status": "ScheduleApplies"
   },
-  "2026-12-22": {
+  "2026-12-23": {
    "off": [],
    "status": "WaitingForSchedule"
   }
