@@ -17,8 +17,24 @@
    "status": "ScheduleApplies"
   },
   "2027-01-01": {
-   "off": [],
-   "status": "WaitingForSchedule"
+   "off": [
+    [
+     120,
+     390,
+     "definite"
+    ],
+    [
+     690,
+     1080,
+     "definite"
+    ],
+    [
+     1290,
+     1440,
+     "definite"
+    ]
+   ],
+   "status": "ScheduleApplies"
   }
  },
  "fail_count": 0,
