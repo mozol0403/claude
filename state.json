@@ -2,28 +2,12 @@
  "daily_sent": "2027-01-02",
  "days": {
   "2027-01-02": {
-   "off": [
-    [
-     0,
-     120,
-     "definite"
-    ],
-    [
-     540,
-     810,
-     "definite"
-    ],
-    [
-     1050,
-     1440,
-     "definite"
-    ]
-   ],
-   "status": "ScheduleApplies"
+   "off": [],
+   "status": "EmergencyShutdowns"
   },
   "2027-01-03": {
    "off": [],
-   "status": "WaitingForSchedule"
+   "status": "EmergencyShutdowns"
   }
  },
  "fail_count": 0,
